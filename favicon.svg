@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="230 70 1000 1000" fill="#1479ff">
+  <!-- Shardwing-Logo, quadratisch für Favicons. -->
+  <path id="s1" d="M533 608 Q880 440 1153 122 L1023 466 L513 695 L481 683 Z"/>
+  <path id="s2" d="M481 683 L513 695 L865 766 L965 938 L500 735 Q468 712 481 683 Z"/>
+  <path id="s3" d="M570 694 L1078 499 L898 728 Z"/>
+  <path id="s4" d="M338 698 L494 631 L432 718 L702 872 L763 963 L690 897 L421 820 Z"/>
+  <path id="s5" d="M308 808 L685 912 L812 1050 L510 982 Z"/>
+</svg>
